@@ -1,0 +1,57 @@
+#include <stdio.h>
+
+int main()
+{
+    int pess, i, gen, masc = 0, fem = 0, perg, naogos = 0, gos = 0, femg = 0, mascg = 0;
+    printf("Me diga o quanto de pessoas vai ter");
+    scanf("%i", &pess);
+    
+    for(i=1;i <= pess; i++){
+        
+        printf("qual seu genero:maculino = 1 ou feminino = 0");
+        scanf("%i", &gen);
+        
+        if(gen == 1){
+            masc++;
+        }
+        else if(gen == 0){
+            fem++;
+        }
+        else{
+            printf("erro");
+        }
+        
+        printf("Gostou do prod?? sim = 1, não = 0");
+        scanf("%i", &perg);
+        
+        if(perg == 1){
+            gos++;
+        }
+        else if(perg == 0){
+            naogos++;
+        }
+        else{
+            printf("erro");
+        }
+        if(gen == 1 && perg == 1){
+            mascg++;
+        }
+        else;
+        if(gen == 0 && perg == 1){
+            femg++;
+        }
+        else;
+        
+    }
+    
+    printf("Pessoas que gostarm do produto: %i \n", gos);
+    printf("Pessoas que não gostarm do produto: %i \n", naogos);
+    if(mascg > femg){
+        printf("Os homens gostam mais do produto");
+    }
+    else{
+        printf("As mulheres gostam mais do produto");
+    }
+    }
+    
+

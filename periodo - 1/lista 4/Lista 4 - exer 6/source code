@@ -1,0 +1,21 @@
+#include <stdio.h>
+
+int main(){
+    int i, num , resp, soma, dez, uni;
+    
+    printf("diga um numero");
+    scanf("%i", &num);
+    if(num <= 18){
+        for(i = 1;i <= 99; i++){
+            dez = i/10;
+            uni = i % 10;
+            
+            soma = dez + uni;
+            
+            if(num == soma){
+            printf("%i - ", i);
+            }
+        }
+    }
+
+}
